@@ -1,5 +1,23 @@
 [
   {
+    "date": "2027-01-01",
+    "copyright": "Goodbye 2026!",
+    "description": "Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)",
+    "jpg": "https://cn.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_UHD.jpg",
+    "webp": "https://cn.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_UHD.jpg",
+    "thumb": "https://cn.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_400x240.jpg",
+    "region": "en-US"
+  },
+  {
+    "date": "2027-01-01",
+    "copyright": "新年小憩",
+    "description": "在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚 (© Photoservice/Getty Images Plus)",
+    "jpg": "https://cn.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_UHD.jpg",
+    "webp": "https://cn.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_UHD.jpg",
+    "thumb": "https://cn.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_400x240.jpg",
+    "region": "zh-CN"
+  },
+  {
     "date": "2026-12-31",
     "copyright": "A fortress in the sky",
     "description": "Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)",
